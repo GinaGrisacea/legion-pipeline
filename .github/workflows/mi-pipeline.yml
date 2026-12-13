@@ -1,0 +1,13 @@
+name: Mi pipeline
+
+on:
+  workflow_dispatch:
+
+jobs:
+  saludar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Acceder al repositorio
+        uses: actions/checkout@v4
+      - name: Imprimir mensaje
+        run: echo "Hola desde el pipeline"
