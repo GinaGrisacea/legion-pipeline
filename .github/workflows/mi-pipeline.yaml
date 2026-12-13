@@ -30,3 +30,9 @@ jobs:
           sudo apt-get update -y
           sudo apt-get install -y cowsay
           /usr/games/cowsay -f eyes "${{ inputs.mensaje }}"
+      - name: Información del servidor
+        run: |
+          echo "Ejecutado por: ${{ github.actor }}"
+          echo "Repositorio: ${{ github.repository }}"
+          echo "Fecha del servidor (UTC): $(date -u)"
+          curl -s https://api.github.com/zen
