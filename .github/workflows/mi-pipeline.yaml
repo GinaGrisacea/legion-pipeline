@@ -36,3 +36,7 @@ jobs:
           echo "Repositorio: ${{ github.repository }}"
           echo "Fecha del servidor (UTC): $(date -u)"
           curl -s https://api.github.com/zen
+      - name: Dar permisos al script
+        run: chmod +x scripts/validar_planes.sh
+      - name: Validar planes
+        run: ./scripts/validar_planes.sh
